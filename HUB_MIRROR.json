@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
-  "hub_commit": "31a0854dfae3bb2162b9d2bdcc3ede3fb0ae69d8",
+  "hub_commit": "f7c4529c57980f7254c57fbb181c6b6531aafd03",
   "verified_bundle_id": "597f0c6211e1394c4e3ae044837ccfe7189c4964d12bedd1e63b970fabc0fbae",
-  "hub_readme_sha256": "bbfea125bcbe1143b8cc6da78a400e417db7b1b97d5b9e032702cf97354a2c99",
+  "hub_readme_sha256": "95d1884e42d5429981ac69bfbb6a33d0ddd73a9d2ee6bf31082135f6d596c0d0",
   "verification": "citation/card/full-file mirror verified against Hugging Face Hub"
 }
